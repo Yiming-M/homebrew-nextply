@@ -1,8 +1,8 @@
 # Nextply: suggests your next move in Duolingo Chess, using a chess engine on your Mac.
 # Tap repository Yiming-M/homebrew-nextply: brew install --cask yiming-m/nextply/nextply
 cask "nextply" do
-  version "1.0.1"
-  sha256 "535cfd305ddd333610e8ec1d9fd0507385f9a5ebbee1164c81df5d742056b676"
+  version "1.0.2"
+  sha256 "0d4ce86ea109507aef4222f486ac0a3bddc99ac160e8d7643a5088da7718ee1c"
 
   url "https://github.com/Yiming-M/nextply/releases/download/v#{version}/Nextply-#{version}.dmg"
   name "Nextply"
@@ -20,6 +20,7 @@ cask "nextply" do
   app "Nextply.app"
 
   zap trash: [
+    "~/Library/Application Support/Nextply",
     "~/Library/Preferences/io.github.yiming-m.nextply.plist",
     "~/Library/Saved Application State/io.github.yiming-m.nextply.savedState",
   ]
